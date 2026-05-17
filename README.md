@@ -1,2 +1,2 @@
 # ChatApp
-Creating Chat App 
+Creating Chat App in rails 8
